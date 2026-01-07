@@ -1,43 +1,25 @@
-# Analyse morphologique des manchots (R)
+# Penguin Morphology Analysis (R)
 
-Ce dépôt contient une analyse exploratoire et des visualisations du jeu de données `palmerpenguins` : mesures morphologiques de trois espèces observées dans l’archipel Palmer (Antarctique).
+This repository contains an exploratory data analysis and visualizations
+based on the `palmerpenguins` dataset, which includes morphological
+measurements of three penguin species observed in the Palmer Archipelago
+(Antarctica).
 
-## Données
-- Source : package R `palmerpenguins`
-- Espèces : Adelie, Chinstrap, Gentoo
-- Variables : longueur du bec (bill_length_mm), profondeur du bec (bill_depth_mm), longueur des nageoires (flipper_length_mm), masse (body_mass_g), sexe, année
+## Data
+- Source: `palmerpenguins` R package
+- Species: Adelie, Chinstrap, Gentoo
+- Variables: bill length (`bill_length_mm`), bill depth (`bill_depth_mm`),
+  flipper length (`flipper_length_mm`), body mass (`body_mass_g`), sex, year
 
-## Objectifs
-- Explorer la variation morphologique entre espèces
-- Visualiser distributions et relations (ggplot2)
-- Préparer résumé reproductible des résultats
+## Objectives
+- Explore morphological variation between penguin species
+- Visualize distributions and relationships using `ggplot2`
+- Produce a reproducible summary of the results
 
-## Prérequis
+## Requirements
 - R (>= 4.0)
-- Packages : tidyverse, palmerpenguins, ggplot2, rmarkdown
+- Packages: tidyverse, palmerpenguins, ggplot2, rmarkdown
 
-Installation rapide :
-```r
-install.packages(c("tidyverse","palmerpenguins","rmarkdown"))
-```
-
-## Utilisation
-- Ouvrir `analysis.Rmd` et knit pour générer le rapport HTML ou exécuter `R/script.R`.
-- Exemple :
-```r
-library(palmerpenguins); data("penguins"); glimpse(penguins)
-```
-
-## Structure du dépôt
-- analysis.Rmd — rapport principal
-- scripts/ — analyses et figures
-- figures/ — sorties graphiques
-
-## Reproductibilité
-Inclure la sortie de `sessionInfo()` et fixer seed (`set.seed(42)`) dans les scripts d’analyse.
-
-## Licence & citation
-Licence : MIT (à préciser).  
-Si vous utilisez ces données, citez le package `palmerpenguins`.
-
-Contributeurs : ajouter prénom/nom et contact.
+## Usage
+- Open `analysis.Rmd` and knit to generate an HTML report,
+  or run scripts located in the `R/` directory.
